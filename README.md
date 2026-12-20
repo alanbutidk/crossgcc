@@ -28,3 +28,19 @@ You can get it by `git clone https://github.com/alanbutidk/ppm` and you can chec
 Now, use `py -m ppm clone alanbutidk/crossgcc` (By `cd'ing into the cloned dir`), it will setup your dependencies, and will not need git.
 
 ---
+
+# CLI Usage
+
+`py -m crossgcc install-gcc -it <PATH TO INSTALL GCC>`
+
+This will install GCC to that path (needs that dir to already exist).
+
+`py -m crossgcc build-gcc -tkn` will take a token, and build gcc on your account (needs 1 hr of time and a github account+token).
+
+---
+
+## LICENSE
+
+Uses GPLv3+ license.
+
+
